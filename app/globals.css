@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-beige: #f5efe0;
+  --color-brown: #3d2b1f;
+  --color-gold: #c5a55a;
+  --color-cream: #fdfaf5;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-beige);
+  color: var(--color-brown);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Elegant thin scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-beige);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold);
+  border-radius: 2px;
+}
+
+/* GSAP visibility default */
+.gsap-hidden {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+/* Section base */
+.section-container {
+  @apply w-full max-w-md mx-auto px-6;
+}
+
+/* Card style */
+.boda-card {
+  @apply bg-boda-beige-card border border-boda-gold/20 rounded-2xl shadow-sm;
+}
+
+/* Gold line accent */
+.gold-line {
+  @apply w-16 h-px bg-boda-gold mx-auto my-4;
+}
+
+/* Typography utilities */
+.title-script {
+  @apply font-script text-boda-brown;
+}
+
+.title-serif {
+  @apply font-playfair text-boda-brown;
+}
+
+.body-text {
+  @apply font-lato text-boda-brown-mid;
+}
